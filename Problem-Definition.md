@@ -79,6 +79,10 @@ _**Problem definition version**_ 1.3 :- Design a semi-automatic titrating machin
 Machine should be portable and user-friendly.Size of the machine should not exceed the volume of 10 cubic feet. Machine should work continuously work for a minimum of 3 hours. The size of the conical flask used in the machine should be of less than 500 ml capacity.Cost of the machine should be within 4,000 rupees.The should dispense the solution and shake the conical flask until the color changes.The machine should identify the color and stop the the process after completionand also should indicate the user about the completion.
 
 
+## Problem definition:
+Design a semi-automatic titrating machine which is able to do accurate titration .Machine should be portable and user-friendly.Size of the machine should not exceed the volume of 10 cubic feet. Machine should work continuously work for a minimum of 3 hours. The size of the conical flask used in the machine should be of less than 500 ml capacity. Cost of the machine should be within 4,000 rupees.The machine should automatically start the process on switching on the machine.The machine should hold the burette tightly and also should dispense the solution slowly from the burette by rotating the knob of the burette. The machine should the conical flask and shake the conical flask on starting the process. The machine should sense the color of the solution in the conical flask. The machine should notify the user about the completion of the process and also should stop dispensing the solution from burette and shaking the conical flask.
+
+
 
 
 
