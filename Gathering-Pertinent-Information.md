@@ -17,6 +17,9 @@ If one reagent is a weak acid or base and the other is a strong acid or base, th
 
 Titrations between a weak acid and a weak base have titration curves which are very irregular. Because of this, no definite indicator may be appropriate and a pH meter is often used to monitor the reaction.
 
+### Titration Process
+
+
 At the equivalence point of a titration, an exactly equivalent amount of titrant has been added to the sample. The experimental point at which the completion of the reaction is marked by some signal is called the end point. This signal can be the colour change of an indicator or a change in some electrical property that is measured during the titration. The difference between the end point and the equivalence point is the titration error, which is kept as small as possible by the proper choice of an end-point signal and a method for detecting it.
 
 For many titration reactions it is possible to find a suitable visual colour indicator that will signal the end point at, or very close to, the equivalence point. Such titrations, classified according to the nature of the chemical reaction occurring between the sample and titrant, include: acid-base titrations, precipitation titrations, complex-formation titrations, and oxidation-reduction (redox) titrations. In acid-base titration (i.e., the titration of an acid with a base, or vice versa), the indicator is a substance that can exist in two forms, an acid form and a basic form, which differ in colour. For example, litmus is blue in alkaline solution and red in acid solution. Phenolphthalein is colourless in acid solution and red in alkaline solution. A wide choice of acid-base indicators is available, varying not only in the colours of the two forms but also in their sensitivity toward acid or base.
