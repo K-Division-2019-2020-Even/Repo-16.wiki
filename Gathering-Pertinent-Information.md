@@ -117,11 +117,85 @@ The G10S introduces the solid, simple operation and space saving design of the C
 1. Portable Digital Weighing Machine Upto 100kg.
 1. Alarm Clock Radio Using Arduino.
 1. Arduino-Based Wireless Frequency Meter.
-1. Portable Rain and Steam Detector.1. 5.Smart Touch-Controlled Multi-Doorbell System.
+1. Portable Rain and Steam Detector.
 1. RTC Automatic Electronic Ring Bell.
 1. Digital Frequency Meter Using Arduino.
 1. Automatic Water Tap Without Using Microcontroller.
 1. RGB Color Detector Using TCS3200 Sensor Module.
 1. LPG Leakage Detector.
+1. Smart Touch-Controlled Multi-Doorbell System.
 
-### Components neede for the project
+## Components needed for the project
+***
+### **1)Arduino Mega:**
+The Arduino MEGA 2560 is designed for projects that require more I/O llines , more sketch
+memory and more RAM. With 54 digital I/O pins, 16 analog inputs so it is suitable for the
+complex projects like 3D printers and robotics projects.
+
+![](https://images-na.ssl-images-amazon.com/images/I/71nfXaUG9bL._SL1500_.jpg)
+
+### Features
+1. 8-Bit Microcontroller.
+1. High Performance, Low Power.
+1. Advanced RISC Architecture.
+1. High Endurance Non-volatile Memory Segments.
+1. In-System Programming by On-chip Boot Program.
+1. True Read-While-Write Operation.
+1. AtmelQTouch library support.
+1. Temperature Range: -40C to 85C Industrial.
+1. Ultra-Low Power Consumption.
+1. Speed Grade: 0 - 16MHz at 4.5V - 5.5V.
+
+
+###   **2)Relay**
+
+A relay is an electrically operated switch. It consists of a set of input terminals for a single or multiple control signals, and a set of operating contact terminals. The switch may have any number of contacts in multiple contact forms, such as make contacts, break contacts, or combinations thereof.
+
+![](https://images-na.ssl-images-amazon.com/images/I/61bL8%2BRf9IL._SX425_.jpg)
+
+### Features
+1. Good for safe control of higher amperage circuits. In power systems, the lower current can control the higher one.
+1. 2-channel high voltage system output, meeting the needs of dual channel control.
+1. Brand new and high quality.
+1. Standard interface that can be controlled directly by microcontroller (Arduino , 8051, AVR, PIC, DSP, ARM)].
+1. Wide range of controllable voltages.
+1. Being able to control high load current, which can reach 250V, 10A or 125V, 15A.
+1. With a normally-open (NO) contact and a normally-closed (NC) contact.
+1. Around the board with 4 mounting holes, easy installation and fixing.
+1. It has a common end, a beginning, a closed-end.
+
+### **3)Color sensor(TCS3200)**
+Color Sensor, based on TCS3200, is a complete color detector capable of detecting static color. The output of the sensor is a square wave with frequency directly proportional to incident light intensity. It also supports fill light by on board LEDs. It includes a TAOS TCS3200 RGB sensor chip and 4 white LEDs. The TCS3200 can detect and measure a nearly limitless range of visible colors. Applications include test strip reading, sorting by color, ambient light sensing and calibration, and color matching, to name just a few. 
+
+![](https://www.electronicscomp.com/image/cache/catalog/tcs3200-tcs230-color-sensor-500x500.jpg)
+
+### Features
+
+1. Single-Supply Operation (2.7V to 5.5V).
+1. High-Resolution Conversion of Light Intensity to Frequency.
+1. Programmable Color and Full-Scale Output Frequency.
+1. Power Down Feature.
+1. Communicates Directly to 5V Microcontroller.
+1. S0~S1: Output frequency scaling selection inputs.
+1. S2~S3: Photodiode type selection inputs.
+1. OUT Pin: Output frequency.
+1. OE Pin: Output frequency enable pin (active low), can be impending when using.
+1. Support LED lamp light supplement control.
+
+### **4)Servo motor**
+
+A servo motor is one of the widely used variable speed drives in industrial production and process automation and building technology worldwide. Although servo motors are not a specific class of motor, they are intended and designed to use in motion control applications which require high accuracy positioning, quick reversing and exceptional performance. Servo motors work on servo mechanism that uses position feedback to control the speed and final position of the motor. 
+
+Internally, a servo motor combines a motor, feedback circuit, controller and other circuit. 
+
+![](https://www.electronicscomp.com/image/cache/catalog/sg90-servo-motor-india-500x500.jpg)
+
+### Specifications
+
+1. 3 pole ferrite, all nylon gear.
+1. Top ball bearing.
+1. Operating Voltage: 4.8V~6.0V.
+1. Operating speed: 0.12sec/60 degree.
+1. Output torque: 1.6kg/cm  4.8V.
+1. Dimension: 21.5 x 11.8 x 22.7mm.
+1. Weight: 9g.
