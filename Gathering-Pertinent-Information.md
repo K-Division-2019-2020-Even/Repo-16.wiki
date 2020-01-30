@@ -1,14 +1,18 @@
 ### Need statement:
-A pharmaceutical company handles many analytical tests every day. Titration is a simple but essential step in the process. Company wishes to have a machine, that conducts the titration of chemicals so that chemists can focus on more complicated analytical tools.
-
 ***
 
-### Titration
+A pharmaceutical company handles many analytical tests every day. Titration is a simple but essential step in the process. Company wishes to have a machine, that conducts the titration of chemicals so that chemists can focus on more complicated analytical tools.
+
+## Titration
+***
+
 [[Titration]] is a type of quantitative chemical analysis. It is used to work out the unknown concentration of a known substance.It makes the use of three main chemical apparatus namely, pipette,conical flask and burette.External indicators like [[phenolphthalein]] or [[methyl orange]] and internal indicators like [[KMnO4]] (potassium permanganate) are used to mark the end point of titration.
 
 A known concentration and volume of a reagent, called the titrant or titrator taken in a burette, is added to a known volume of another reagent, the analyte or titrand taken in a conical flask. This is done slowly from a burette until the end point is reached. The volume added before the end point is reached is noted. Because one of the solutions, the titrant, has a known concentration, that of the other, the titrand, can be calculated.Professionals now use a pH meter, which is potentiometer with an electrode whose potential depends on the amount of H+ ions in the solution. The pH of the solution is measured throughout the titration, more accurately than with an indicator. At the endpoint there is a sudden change in the measured pH.Since the volume measurement takes a key role in the process, titration is considered as the quantitative analysis.
 
 ### Titration Curve
+***
+
 A titration curve is a curve in graph the x-coordinate of which represents the volume of titrant added since the beginning of the titration, and the y-coordinate of which represents the concentration of the analyte at the corresponding stage of the titration (in an acid–base titration, the y-coordinate usually represents the pH of the solution).
 
 In an acid–base titration, the titration curve represents the strength of the corresponding acid and base. For a strong acid and a strong base, the curve will be relatively smooth and very steep near the equivalence point. Because of this, a small change in titrant volume near the equivalence point results in a large pH change and many indicators would be appropriate (for instance litmus, phenolphthalein or bromothymol blue).
@@ -17,7 +21,10 @@ If one reagent is a weak acid or base and the other is a strong acid or base, th
 
 Titrations between a weak acid and a weak base have titration curves which are very irregular. Because of this, no definite indicator may be appropriate and a pH meter is often used to monitor the reaction.
 
+![](https://upload.wikimedia.org/wikipedia/commons/0/05/Oxalic_acid_titration_grid.svg)
 ### Titration Process
+***
+
 
 
 At the equivalence point of a titration, an exactly equivalent amount of titrant has been added to the sample. The experimental point at which the completion of the reaction is marked by some signal is called the end point. This signal can be the colour change of an indicator or a change in some electrical property that is measured during the titration. The difference between the end point and the equivalence point is the titration error, which is kept as small as possible by the proper choice of an end-point signal and a method for detecting it.
@@ -26,3 +33,95 @@ For many titration reactions it is possible to find a suitable visual colour ind
 
 Precipitation titrations may be illustrated by the example of the determination of chloride content of a sample by titration with silver nitrate, which precipitates the chloride in the form of silver chloride. The presence of the first slight excess of silver ion (i.e., the end point) can be marked by the appearance of a coloured precipitate. One way in which this can be done is by employing potassium chromate as indicator. Potassium chromate reacts with the first slight excess silver ion to form a red precipitate of silver chromate. Another method involves the use of an adsorption indicator, the indicator action being based on the formation on the surface of the precipitate of an adsorbed layer of silver indicator salt, which forms only when an excess of silver ion is present.
 
+## Existing Sulutions
+***
+### Easyplus automated titrator
+This is precipitation titrator used for chloride determination in food and other products, plus silver content determination by precipitation.
+
+![](https://3.imimg.com/data3/UP/FX/MY-5997386/easy-plus-titration-500x500.jpg)
+
+### Characteristics
+**Simple & Affordable**:
+Swiss engineering, and the highest quality parts and materials, make this compact and accurate titrator a perfect addition to any quality laboratory.
+
+**Quick and Easy Titration**:
+The iTitrate™ built-in intelligence requires only a few parameters to be set before the instrument is ready for precipitation titration.
+
+**Easy Programming**:
+Set just the minimum parameters, and the titrator will program the rest, including accurate calculations based on your selected measurement units.
+
+**Truly Global**:
+The instrument speaks your language, and 14 others. Learning and using a new analytical instrument has never been so easy.
+
+
+
+|Specifications||
+|---|---|
+|Application Type|Potentiometric|
+|Burette|EasyPlus burette 20mL (included)|
+|If…Then Conditions|No|
+|Number of Titration Methods|1|
+|Options|EasyDirect™ Titration PC Software; USB-P25 printer; EasyPump|
+|Parallel Titration|No|
+|Parameter|Precipitation|
+|PC Software (Optional)|EasyDirect|
+|Sensor|EM45-BNC sensor precipitation (included)|
+|Supported Stirrer Motors|EasyStir GT (included)|
+|User Interface|iTitrate|
+|User Rights and Management|No|
+|Material Number(s)|30060043|
+
+## Titrator Compact G10S
+***
+### Robust titrator for general applications
+The G10S introduces the solid, simple operation and space saving design of the Compact titrators. Up to 5 analysis methods with 10 method functions + 4 shortcuts per user. Ideal for dedicated QC applications with several operators.
+
+![](https://www.mt.com/images/WebShop/MainImage/30267117.jpg)
+
+### Characteristics
+**One Click User Interface**:With the intuitive One Click touchscreen interface, customize home screens to run your workflows quickly and easily with a single tap on the screen.
+
+**Secure Operation**:Designate "Expert" and "Routine" user groups to allow full or limited access to methods, results and instrument setup parameters.
+
+**Simple Automation**:Compact titrators support an automatic Rondolino sample changer. Analysis of up to 9 samples plus automated cleaning and conditioning functions speed up your daily tasks.
+
+**Safe Chemical Handling**:Reduce user contact with chemicals by automatically draining and refilling the titrator cell and preventing waste overflow with dedicated accessories.
+
+**Flexible Data Management**:Compact titrators offer multiple options for data handling. Export data in CSV, PDF or XML files via a memory stick or connect a printer directly via the USB port.
+
+|Specifications||
+|---|---|
+|Max. Number of Methods|	5|
+|Method Functions per Method|	10 max|
+|Additional Burette Drives (Optional)|	None|
+|Shortcuts per user|	4|
+|Application Type	|Potentiometric|
+|Automation Option(s)|	Rondolino|
+|Barcode Reader Connection|	No|
+|Display	|Full-color 5.7 in VGA, touch screen|
+|Karl Fischer titration|	No|
+|One Click® User Interface	|Yes|
+|Parallel Titration|	No|
+|Plug & Play Features|	Burettes and Sensors|
+|Predefined methods|	20|
+|Printer Connection	|Yes (USB)|
+|Solvent Manager Option|	Yes|
+|User Rights and Management|	Predefined "Expert" and "Routine" roles|
+|User-Defined Calculations|	No|
+|Languages	|Chinese, English, French, German, Italian, Korean, Polish, Portuguese, Russian, Spanish|
+|Material Number(s)|	30267117|
+
+
+### DIY projects
+
+1. Portable Digital Weighing Machine Upto 100kg.
+1. Alarm Clock Radio Using Arduino.
+1. Arduino-Based Wireless Frequency Meter.
+1. Portable Rain and Steam Detector.1. 5.Smart Touch-Controlled Multi-Doorbell System.
+1. RTC Automatic Electronic Ring Bell.
+1. Digital Frequency Meter Using Arduino.
+1. Automatic Water Tap Without Using Microcontroller.
+1. RGB Color Detector Using TCS3200 Sensor Module.
+1. LPG Leakage Detector.
+
+### Components neede for the project
