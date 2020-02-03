@@ -11,7 +11,7 @@
 ***
 |**Functions**|Mean 1|Mean 2|Mean 3|Mean 4|
 |---|---|---|---|---|
-|1.Hold the burette|	Mechanical arm	|Robotic arm|	Edge Clamping|	Burette stand|
+|1.Hold the burette|	Mechanical arm![](https://github.com/K-Division-2019-2020-Even/Repo-16/blob/master/mechanical%20arm.jpg)	|Robotic arm|	Edge Clamping|	Burette stand|
 |2.Colour sensor|	TCS230![](https://github.com/K-Division-2019-2020-Even/Repo-16/blob/master/TCS230.jfif)|	TCS3200![](https://github.com/K-Division-2019-2020-Even/Repo-16/blob/master/TCS3200.jpg)	|Robosoft|NXT color sensor V2![](https://github.com/K-Division-2019-2020-Even/Repo-16/blob/master/sensor%20NXT.jfif)|	
 |3.Hold the conical flask|	Mechanical arm|	Robotic arm|	Edge Clamping|	Burette stand|
 |4.Shaking conical flask|	Linkage mechanism|	Rotating cylinder|	Cam mechanism|	Stirrer  ![](https://github.com/K-Division-2019-2020-Even/Repo-16/blob/master/Stirrer.jpg)|
