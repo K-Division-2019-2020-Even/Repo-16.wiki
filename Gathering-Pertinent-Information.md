@@ -199,3 +199,37 @@ Internally, a servo motor combines a motor, feedback circuit, controller and oth
 1. Output torque: 1.6kg/cm  4.8V.
 1. Dimension: 21.5 x 11.8 x 22.7mm.
 1. Weight: 9g.
+
+### **5)Burette**
+
+A graduated glass tube with a tap at one end, for delivering known volumes of a liquid, especially in titrations.
+
+![](https://cdn.shopify.com/s/files/1/1064/0118/products/25ml_Burette_Close_Up_512x512.jpg?v=1539188763)
+|Specifications||
+|---|---|
+|Size|	50 ML|
+|UNSPSC Code|	41120000|
+
+### **6)Conical flask**
+
+An Erlenmeyer flask, also known as a conical flask (BrE) or a titration flask, is a type of laboratory flask which features a flat bottom, a conical body, and a cylindrical neck.
+
+![](https://assets.fishersci.com/TFS-Assets/CCG/product-images/F6456-01~p.eps-650.jpg)
+
+|Specifications||
+|---|---|
+|Material|	Pyrex Glass|
+|Disposable|	No|
+|Mouth Style|	Narrow|
+|Sterility|	Non-sterile|
+|Writing Surface|	Large Enamel Marking|
+
+### **7)Jumper Wires**
+![](https://images-na.ssl-images-amazon.com/images/I/61nFl5WbQPL._SX425_.jpg)
+
+### **Cost estimation**
+
+Estimated total cost= Rs.5,000
+
+## References
+
