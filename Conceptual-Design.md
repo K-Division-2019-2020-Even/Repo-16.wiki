@@ -14,7 +14,7 @@
 |1.Hold the burette|	Mechanical arm	|Robotic arm|	Edge Clamping|	Burette stand|
 |2.Colour sensor|	TCS230|	TCS3200	|Rotobotix|NXT color sensor V2|	
 |3.Hold the conical flask|	Mechanical arm|	Robotic arm|	Edge Clamping|	Burette stand|
-|4.Shaking conical flask|	Linkage mechanism|	Rotating cylinder|	Cam mechanism![](https://github.com/K-Division-2019-2020-Even/Repo-16/blob/master/Cam%20mechanism.jfif)|	Stirrer|
+|4.Shaking conical flask|	Linkage mechanism|	Rotating cylinder|	Cam mechanism|	Stirrer  ![](https://github.com/K-Division-2019-2020-Even/Repo-16/blob/master/Stirrer.jpg)|
 |5.Knob rotator	DC motor|	Stepper motor|	Servo motor|	Clipper|DC motor|
 
 
